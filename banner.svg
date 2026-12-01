@@ -8,90 +8,118 @@
     </style>
 
     <!-- Grid quadriculado estilo caderno -->
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e5e2d8" stroke-width="1"/>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 H 0 V 24" fill="none" stroke="#dcdbd5" stroke-width="0.7"/>
     </pattern>
 
     <!-- Halftone pontilhado em vermelho suave -->
     <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.35" fill="#dc2626" fill-opacity="0.16"/>
+      <circle cx="2" cy="2" r="1.35" fill="#dc2626" fill-opacity="0.18"/>
     </pattern>
   </defs>
 
   <!-- Fundo papel editorial + grid -->
-  <rect width="1200" height="440" fill="#f5f3ed"/>
+  <rect width="1200" height="440" fill="#eeede8"/>
   <rect width="1200" height="440" fill="url(#grid)"/>
 
-  <!-- Halftone sutil apenas nas bordas -->
-  <ellipse cx="1150" cy="110" rx="95" ry="110" fill="url(#dots)"/>
-  <ellipse cx="1130" cy="310" rx="110" ry="110" fill="url(#dots)"/>
-  <ellipse cx="140" cy="35" rx="110" ry="45" fill="url(#dots)"/>
+  <!-- Manchas de halftone vermelho complementando o céu ASCII -->
+  <ellipse cx="180" cy="36" rx="140" ry="44" fill="url(#dots)"/>
+  <ellipse cx="620" cy="60" rx="140" ry="60" fill="url(#dots)"/>
+  <ellipse cx="1110" cy="95" rx="135" ry="95" fill="url(#dots)"/>
+  <ellipse cx="1125" cy="285" rx="130" ry="110" fill="url(#dots)"/>
+  <ellipse cx="655" cy="330" rx="120" ry="75" fill="url(#dots)"/>
+
+  <!-- Nuvens ASCII orgânicas que contornam o gatinho -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#7d7c78" opacity="0.82">
+    <text x="0" y="16" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                           .   ..,.....:,..:,  .    .      ,.....-:. .;=*+=:-==,:.;-:.:=+=;  ,=-*@%%%</text>
+    <text x="0" y="29" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                    .              ..     .::.       ..  :=*+-.  ...,,.  . ..    .   :,:.   ,-+=-=#@@</text>
+    <text x="0" y="42" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                          ..        .            .,..     ,;:,.  ..,...                 .,.  ,---;;--</text>
+    <text x="0" y="55" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                                  :=;,              :.,:,                    . .     </text>
+    <text x="0" y="68" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                                  .-;.                                               </text>
+    <text x="0" y="81" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                   ....       .,....,..                           .;;,,              </text>
+    <text x="0" y="94" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                   ,::,.     ,-;:.                                :--=:.,            </text>
+    <text x="0" y="107" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                         ....,::,.                                ..,;:..          ,.</text>
+    <text x="0" y="120" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                         ,:-=,                                   . ..,;;;:,:    .:-+-</text>
+    <text x="0" y="133" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                         .;+-                                       .::;::;,....,,;-,</text>
+    <text x="0" y="146" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                 ... .,:;,:=;                                       ..,::;....::..   </text>
+    <text x="0" y="159" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                  .::,:,:-==-.                                       .,;:;.  ,:.,.   </text>
+    <text x="0" y="172" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                  .,:--::;;:.                                       .:,.    .;..     </text>
+    <text x="0" y="185" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                  .,:;;-=+=,.,                                      ..    .,.,.:.   .</text>
+    <text x="0" y="198" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                   ....;;--:,                                        .   ..... ..   .</text>
+    <text x="0" y="211" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                         ,;--,.                                       ,,..     ..,,,.</text>
+    <text x="0" y="224" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                     .   .;=;,,                                       .;.       .,;-:</text>
+    <text x="0" y="237" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                               ..     .::-;:::,                                        .           ,,</text>
+    <text x="0" y="250" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                               ..     :-==;...,                                           .:.       .</text>
+    <text x="0" y="263" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                               ...   .:;;:,  ..                                           .::.   .,.,</text>
+    <text x="0" y="276" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                               ..    .,;-.     .                                    ..   ,::,    .:==</text>
+    <text x="0" y="289" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                               ..    .,:,     ...                                  .     ..,..   .;==</text>
+    <text x="0" y="302" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                         ..  ,,.                                              ,,.,,,-</text>
+    <text x="0" y="315" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                       ..,:::;:...,                                          ..:::,.:</text>
+    <text x="0" y="328" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                           ::,......                           .      ..     .,...  .</text>
+    <text x="0" y="341" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                                   .                          ...      ,.     ..,,  ,</text>
+    <text x="0" y="354" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                                   ..                      ,,.. .     ..      .:,.  :</text>
+    <text x="0" y="367" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                               ....:,.                         . ::;.             ..;</text>
+    <text x="0" y="380" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                                 .,;:.               ....      ..;-+;.            :;:</text>
+    <text x="0" y="393" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                                  ..        .,. .:,.,;.       ,,,;;;::,...,,.   .::-:</text>
+  </g>
+
+  <!-- Skyline ASCII encostado na base -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#111111" opacity="0.75">
+    <text x="0" y="436" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                   |.=-#||=-#:.||#:.||#:.=-#||=-#:||-#:|                          |#:.=-||.=-#:.|-#:.|  </text>
+    <text x="0" y="423" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                   |=-#:||-#:.=||:.=||:.=-#:||-#:.||#:.|                          |:.=-#||=-#:.=|#:.=|  </text>
+    <text x="0" y="410" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                   |-#:.||#:.=-|     |.=-#:.||#:.=|                               |.=-#:||-#:.=-|:.=-|  </text>
+    <text x="0" y="397" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                         |:.=-#|     |=-#:.=||:.=-|                               |=-#:.||#:.=-#|.=-#|  </text>
+    <text x="0" y="384" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                         |.=-#:|     |-#:.=-|                                     |-#:.=||:.=-#:|       </text>
+    <text x="0" y="371" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                     |#:.=-#|                                            |.=-#:.|       </text>
+    <text x="0" y="358" textLength="1197" lengthAdjust="spacing" xml:space="preserve">                                                                                                                         |=-#:.=|       </text>
+  </g>
 
   <!-- Carimbo no canto superior direito -->
-  <text x="1168" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#7d7c78">01.12.2026 · 20:22</text>
+  <text x="1168" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#7d7c78">01.12.2026 · 20:48</text>
 
-  <!-- Gatinho de emoticon (posição direita limpa, sem texto atrás) -->
-  <g font-family="'Segoe UI Symbol', 'Apple Symbols', 'Noto Sans Symbols', monospace" font-size="12.5" fill="#1c1917" opacity="0.92" xml:space="preserve">
-    <text x="710" y="64">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
-    <text x="710" y="77">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠏⡸⠈⢢⡀⠀⠀⠀⠀⠀⠀⠀</text>
-    <text x="710" y="90">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡸⠀⡇⠀⠀⠱⡄⠀⠀⠀⠀⠀⠀</text>
-    <text x="710" y="103">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⠃⢰⣀⠀⠀⠀⢃⠀⠀⠀⠀⠀⠀</text>
-    <text x="710" y="116">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡰⠃⠀⠘⠙⠦⣀⠀⢸⡀⠀⠀⠀⠀⠀</text>
-    <text x="710" y="129">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠖⠉⠀⠀⠀⠀⠀⠀⠀⠁⠀⢇⠀⠀⠀⠀⠀</text>
-    <text x="710" y="142">⠀⠀⢀⣀⣀⣤⠤⠤⠤⠒⠒⠋⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⠀⠀⠘⣦⡴⠋⠀⠀</text>
-    <text x="710" y="155">⢸⡉⠁⢀⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⡇⠀⠀⠋⣣⡤⠔⠂</text>
-    <text x="710" y="168">⠈⠳⣄⠀⠀⠈⠉⣶⠂⠀⠀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠉⠛⠁⠀⠀⠉⠀⠆⠀⠀</text>
-    <text x="710" y="181">⠀⠀⠈⢦⡀⠀⠀⠸⠄⠀⠀⣿⣿⣿⠀⠀⠐⠒⠀⠀⠀⠀⠀⠀⠀⠀⣸⠀⠀⠀</text>
-    <text x="710" y="194">⠀⠀⠀⠀⠈⠓⠢⠤⡄⠀⠀⠈⠛⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⠃⠀⠀⠀</text>
-    <text x="710" y="207">⠀⠀⠀⠀⠀⢠⠤⠖⣻⠍⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠜⠁⠀⠀⠀⠀</text>
-    <text x="710" y="220">⢀⡤⠤⠤⣀⠀⠠⠎⠉⢧⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠹⡀⠀⠀⠀⠀⠀</text>
-    <text x="710" y="233">⢎⠀⠀⠀⠀⠱⡄⠀⠀⠀⠈⠉⠉⠏⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀</text>
-    <text x="710" y="246">⠈⠳⡄⠀⠀⠀⢸⡀⠀⠀⠀⠀⡼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⠀⠀⠀⠀⠀</text>
-    <text x="710" y="259">⠀⠀⢹⠀⠀⠀⠈⡇⠀⠀⠀⡼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡀⠈⡇⠀⠀⠀⠀</text>
-    <text x="710" y="272">⠀⠀⠀⡇⠀⠀⢰⡇⠀⠀⡼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⠧⠀⢸⡀⠀⠀⠀</text>
-    <text x="710" y="285">⠀⠀⠀⢷⠀⠀⢸⡇⠀⣰⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠃⠀⠀⠇⠀⠀⠀</text>
-    <text x="710" y="298">⠀⠀⠀⠘⡄⠀⠘⡇⢰⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⢸⠀⠀⠀</text>
-    <text x="710" y="311">⠀⠀⠀⠀⠳⡄⠀⠘⢺⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀</text>
-    <text x="710" y="324">⠀⠀⠀⠀⠀⠈⠒⠦⠌⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠀⠀⠀</text>
-    <text x="710" y="337">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⡄⠀⠀⢀⠀⠀⠀⢀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀</text>
-    <text x="710" y="350">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⣄⠀⠘⣄⠀⠀⢸⠀⠀⠀⢸⠀⠀⠀⠀⣸⠀⠀⠀</text>
-    <text x="710" y="363">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⠦⣜⣆⠀⢸⡀⠀⠀⡼⠀⠀⣀⡴⠃⠀⠀⠀</text>
-    <text x="710" y="376">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠁⠉⠉⠉⠉⠉⠉⠁⠀⠀⠀⠀⠀</text>
+  <!-- Gatinho de emoticon -->
+  <g font-family="'Segoe UI Symbol', 'Apple Symbols', 'Noto Sans Symbols', monospace" font-size="12.5" fill="#111111" opacity="0.94" xml:space="preserve">
+    <text x="710" y="68">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+    <text x="710" y="81">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠏⡸⠈⢢⡀⠀⠀⠀⠀⠀⠀⠀</text>
+    <text x="710" y="94">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡸⠀⡇⠀⠀⠱⡄⠀⠀⠀⠀⠀⠀</text>
+    <text x="710" y="107">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⠃⢰⣀⠀⠀⠀⢃⠀⠀⠀⠀⠀⠀</text>
+    <text x="710" y="120">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡰⠃⠀⠘⠙⠦⣀⠀⢸⡀⠀⠀⠀⠀⠀</text>
+    <text x="710" y="133">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠖⠉⠀⠀⠀⠀⠀⠀⠀⠁⠀⢇⠀⠀⠀⠀⠀</text>
+    <text x="710" y="146">⠀⠀⢀⣀⣀⣤⠤⠤⠤⠒⠒⠋⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⠀⠀⠘⣦⡴⠋⠀⠀</text>
+    <text x="710" y="159">⢸⡉⠁⢀⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⡇⠀⠀⠋⣣⡤⠔⠂</text>
+    <text x="710" y="172">⠈⠳⣄⠀⠀⠈⠉⣶⠂⠀⠀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠉⠛⠁⠀⠀⠉⠀⠆⠀⠀</text>
+    <text x="710" y="185">⠀⠀⠈⢦⡀⠀⠀⠸⠄⠀⠀⣿⣿⣿⠀⠀⠐⠒⠀⠀⠀⠀⠀⠀⠀⠀⣸⠀⠀⠀</text>
+    <text x="710" y="198">⠀⠀⠀⠀⠈⠓⠢⠤⡄⠀⠀⠈⠛⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⠃⠀⠀⠀</text>
+    <text x="710" y="211">⠀⠀⠀⠀⠀⢠⠤⠖⣻⠍⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠜⠁⠀⠀⠀⠀</text>
+    <text x="710" y="224">⢀⡤⠤⠤⣀⠀⠠⠎⠉⢧⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠹⡀⠀⠀⠀⠀⠀</text>
+    <text x="710" y="237">⢎⠀⠀⠀⠀⠱⡄⠀⠀⠀⠈⠉⠉⠏⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀</text>
+    <text x="710" y="250">⠈⠳⡄⠀⠀⠀⢸⡀⠀⠀⠀⠀⡼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⠀⠀⠀⠀⠀</text>
+    <text x="710" y="263">⠀⠀⢹⠀⠀⠀⠈⡇⠀⠀⠀⡼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡀⠈⡇⠀⠀⠀⠀</text>
+    <text x="710" y="276">⠀⠀⠀⡇⠀⠀⢰⡇⠀⠀⡼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⠧⠀⢸⡀⠀⠀⠀</text>
+    <text x="710" y="289">⠀⠀⠀⢷⠀⠀⢸⡇⠀⣰⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠃⠀⠀⠇⠀⠀⠀</text>
+    <text x="710" y="302">⠀⠀⠀⠘⡄⠀⠘⡇⢰⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⢸⠀⠀⠀</text>
+    <text x="710" y="315">⠀⠀⠀⠀⠳⡄⠀⠘⢺⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀</text>
+    <text x="710" y="328">⠀⠀⠀⠀⠀⠈⠒⠦⠌⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠀⠀⠀</text>
+    <text x="710" y="341">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⡄⠀⠀⢀⠀⠀⠀⢀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀</text>
+    <text x="710" y="354">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⣄⠀⠘⣄⠀⠀⢸⠀⠀⠀⢸⠀⠀⠀⠀⣸⠀⠀⠀</text>
+    <text x="710" y="367">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⠦⣜⣆⠀⢸⡀⠀⠀⡼⠀⠀⣀⡴⠃⠀⠀⠀</text>
+    <text x="710" y="380">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠁⠉⠉⠉⠉⠉⠉⠁⠀⠀⠀⠀⠀</text>
   </g>
 
-  <!-- Borda direita de símbolos/emoticons ASCII bem espaçados -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7d7c78" opacity="0.72">
-    <text x="1142" y="76">.:;+</text>
-    <text x="1152" y="106">+=*</text>
-    <text x="1134" y="142">*@#</text>
-    <text x="1148" y="178">::.</text>
-    <text x="1138" y="214">=-+</text>
-    <text x="1144" y="250">(o)</text>
-    <text x="1132" y="272">@@@</text>
-    <text x="1148" y="308">.:*</text>
-    <text x="1136" y="344">|#:</text>
-  </g>
-
-  <!-- Estrelinhas (sparkles) formando moldura ao redor do lado direito -->
-  <path d="M 1110 52 Q 1110 74 1132 74 Q 1110 74 1110 96 Q 1110 74 1088 74 Q 1110 74 1110 52 Z" fill="#111111"/>
-  <path d="M 1152 192 Q 1152 204 1164 204 Q 1152 204 1152 216 Q 1152 204 1140 204 Q 1152 204 1152 192 Z" fill="#b91c1c"/>
-  <path d="M 1098 318 Q 1098 336 1116 336 Q 1098 336 1098 354 Q 1098 336 1080 336 Q 1098 336 1098 318 Z" fill="#b91c1c"/>
-  <path d="M 692 78 Q 692 90 704 90 Q 692 90 692 102 Q 692 90 680 90 Q 692 90 692 78 Z" fill="#b91c1c"/>
-  <path d="M 668 308 Q 668 318 678 318 Q 668 318 668 328 Q 668 318 658 318 Q 668 318 668 308 Z" fill="#111111"/>
-
-  <!-- Barras verticais estilo código/ASCII discretas na borda inferior -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#7d7c78" opacity="0.68">
-    <text x="24" y="410">|#:.|   |:#|   |:.#|   |-#|     |:..|   |+##..##=.|   |::##-#|   |#|   |###|   |-=:|   |..|   |:#|</text>
-    <text x="24" y="426">|###|   |:#|   |.=:|   |.#|     |..:|   |.(#):.=:#|   |#..::#|   |#|   |-#.|   |-#.|   |..|   |:#|</text>
-  </g>
+  <!-- 2 Estrelas GRANDES + estrelas médias/pequenas equilibradas -->
+  <path d="M 1090 56 Q 1090 96 1130 96 Q 1090 96 1090 136 Q 1090 96 1050 96 Q 1090 96 1090 56 Z" fill="#111111"/>
+  <path d="M 642 260 Q 642 288 670 288 Q 642 288 642 316 Q 642 288 614 288 Q 642 288 642 260 Z" fill="#b91c1c"/>
+  <path d="M 678 66 Q 678 80 692 80 Q 678 80 678 94 Q 678 80 664 80 Q 678 80 678 66 Z" fill="#111111"/>
+  <path d="M 1142 232 Q 1142 246 1156 246 Q 1142 246 1142 260 Q 1142 246 1128 246 Q 1142 246 1142 232 Z" fill="#b91c1c"/>
+  <path d="M 1068 318 Q 1068 327 1077 327 Q 1068 327 1068 336 Q 1068 327 1059 327 Q 1068 327 1068 318 Z" fill="#111111"/>
 
   <!-- Caminho estilo terminal no topo esquerdo -->
-  <text x="60" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2.5" fill="#7d7c78">~/maiz4 · paraíba, brasil</text>
+  <text x="60" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2.5" fill="#7d7c78">~/maiz4 · paraíba, brasil</text>
 
-  <!-- Nome principal com a fonte exata dotemp-8bit (dt) -->
-  <text x="56" y="196" font-family="dt" font-size="108" fill="#111111">maiza</text>
-  <text x="56" y="294" font-family="dt" font-size="108" fill="#111111">moura<tspan fill="#b91c1c">.</tspan></text>
+  <!-- Nome principal com a fonte dotemp-8bit (dt) -->
+  <text x="56" y="200" font-family="dt" font-size="108" fill="#111111">maiza</text>
+  <text x="56" y="298" font-family="dt" font-size="108" fill="#111111">moura<tspan fill="#b91c1c">.</tspan></text>
 
-  <!-- Subtítulo com a mesma fonte dt -->
-  <text x="60" y="348" font-family="dt" font-size="31" fill="#111111" opacity="0.82">sistemas de informação · java developer.</text>
+  <!-- Subtítulo -->
+  <text x="60" y="350" font-family="dt" font-size="31" fill="#111111" opacity="0.82">sistemas de informação · java developer.</text>
 </svg>

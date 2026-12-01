@@ -1,56 +1,90 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="100%" role="img" aria-label="Maiza Moura - Sistemas de Informação e Java Developer">
   <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e6e3da" stroke-width="1"/>
+    <!-- Grid quadriculado estilo caderno -->
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e5e2d8" stroke-width="1"/>
     </pattern>
-    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#dc2626" fill-opacity="0.16"/>
+
+    <!-- Halftone pontilhado em vermelho suave -->
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#dc2626" fill-opacity="0.20"/>
     </pattern>
+
+    <!-- Leve efeito glitch/pixelado na borda da tipografia -->
+    <filter id="glitch-edge" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02 0.35" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
   </defs>
 
   <!-- Fundo papel editorial + grid -->
-  <rect width="1200" height="380" fill="#f6f4ee"/>
+  <rect width="1200" height="380" fill="#f5f3ed"/>
   <rect width="1200" height="380" fill="url(#grid)"/>
 
-  <!-- Manchas pontilhadas suaves em vermelho -->
-  <rect x="680" y="36" width="220" height="140" fill="url(#dots)" rx="16"/>
-  <rect x="940" y="96" width="210" height="180" fill="url(#dots)" rx="16"/>
-  <rect x="120" y="20" width="180" height="80" fill="url(#dots)" rx="12"/>
+  <!-- Manchas orgânicas de halftone vermelho -->
+  <ellipse cx="140" cy="40" rx="110" ry="50" fill="url(#dots)"/>
+  <ellipse cx="760" cy="70" rx="130" ry="70" fill="url(#dots)"/>
+  <ellipse cx="1030" cy="85" rx="160" ry="95" fill="url(#dots)"/>
+  <ellipse cx="980" cy="245" rx="190" ry="110" fill="url(#dots)"/>
+  <ellipse cx="640" cy="270" rx="110" ry="75" fill="url(#dots)"/>
 
-  <!-- Textura ASCII discreta -->
-  <g font-family="'Courier New', Courier, monospace" font-size="13" fill="#9ca3af" opacity="0.6">
-    <text x="690" y="54">.:;+=*  ..::  ++=--   .:*@#%::.   ..--++</text>
-    <text x="740" y="76">::..  +*=-  ..::  +##%*:  ..  :=+*+</text>
-    <text x="640" y="98">..::  --==++  .::  **##  .:..  ==++**</text>
-    <text x="810" y="122">::  *#%@+=.  ..::  :--++  ..::</text>
-    <text x="730" y="150">..  :=+*#%  ..  ::--==  ..  :*#%</text>
-    <text x="850" y="178">.:  ++==--  ::..  *#%@  .:  --==</text>
-    <text x="780" y="206">::..  :*#%  ..::  --==++  .:..  **</text>
-    <text x="890" y="234">..  +=--::  *#%@::  ..  :=+*</text>
-    <text x="710" y="262">.:..  --==  ..::  ++**##  .:..  :--</text>
-    <text x="830" y="288">::  *#%@  ..  :=+*  ..::  --==</text>
+  <!-- Carimbo de data/hora no canto superior direito -->
+  <text x="1005" y="34" font-family="'Courier New', Courier, monospace" font-size="13" fill="#6b6860" letter-spacing="1">01.12.2026  20:13</text>
+
+  <!-- Textura ASCII rica no lado direito -->
+  <g font-family="'Courier New', Courier, monospace" font-size="12.5" fill="#7c786e" opacity="0.72">
+    <text x="580" y="28">..  :;+=*    .:..      .;-=+:      ..::   ;*+=--     .:;*@#%::.    ..--++   ..:=+</text>
+    <text x="530" y="46">.:;+*=    ..::   :;+=*    ..::   +##%*:   ..  :=+*+   .:;+=*   ..::   :+##%*</text>
+    <text x="610" y="64">..   :;+=*  ..   =-+%+=..   .;-+:.   ..:=+*   .:;*@#%   ..   :=+*+  .:..  *@@</text>
+    <text x="550" y="82">::..  +*=-  ..::  +##%*:  ..  :=+*+  .:;+=*  ..::  :+##%*  ..  :=+*+  ..::  *@@</text>
+    <text x="630" y="100">..::  --==++  .::  **##  .:..  ==++**  .:;+=*  ..::  :+##%*  ..  :=+*+  ..  .;*@@</text>
+    <text x="590" y="118">::  *#%@+=.  ..::  :--++  ..::  ;%%;   ..   :=+*+  .;*@#%  ..   :=+*+  .:..  .+</text>
+    <text x="645" y="136">..  :=+*#%  ..  ::--==  ..  :*#%   ;=*:..+%+-@##*=   ;);   ..  :=+*+  ..::</text>
+    <text x="570" y="154">.:  ++==--  ::..  *#%@  .:  --==   ..:  -=   ,#~+.  ..  :=+*+  ..::  ;   ..  .:</text>
+    <text x="615" y="172">::..  :*#%  ..::  --==++  .:..  **   ;@*   ..  :=+*+  ..::  -+(+;..   ..  ::</text>
+    <text x="560" y="190">..  +=--::  *#%@::  ..  :=+*   ==::.  .+%+-   ..  :=+*+  ..::  ;   ::..  ;;,</text>
+    <text x="625" y="208">.:..  --==  ..::  ++**##  .:..  :--   .;%-  ::;+-*:   =%=  ..  :=+*+  ..  :-</text>
+    <text x="585" y="226">::  *#%@  ..  :=+*  ..::  --==   ++..  :-   ..  %%;..  ->;   ;::=@##-*-</text>
+    <text x="640" y="244">..  :=+*#%  ..  ::--==  ..  :*#%   ..  -=   (o)   ..  :=+*+  ..::  .</text>
+    <text x="595" y="262">.:  ++==--  ::..  *#%@  .:  --==   ;*@#   @@@@@  ..  :=+*+  ..::  :.</text>
+    <text x="545" y="280">..::  --==++  .::  **##  .:..  ==++**   .#++%@;   ..  ->;  ..  :<tspan fill="#b91c1c" opacity="0.8">+=</tspan>  ..::</text>
+    <text x="605" y="298">::  *#%@+=.  ..::  :--++  ..::  ..==%   ;;.  ..  ->;  ..  :<tspan fill="#b91c1c" opacity="0.8">+=</tspan>  ..::  :+&lt;-</text>
   </g>
 
-  <!-- Borda ASCII inferior estilo skyline/código -->
-  <g font-family="'Courier New', Courier, monospace" font-size="12" fill="#8b877e" opacity="0.72">
-    <text x="16" y="330">..:=:|      |..|      |##:#|      |#=|    ..::  |#|  ..::  |##:#|  |#|    |##|  |###|  .:=:|</text>
-    <text x="16" y="348">#:=#.|  ..  |..|  .:  |##:#|  ..  |#=|  .:##:.  |#=| .:##. |##:#|  |#=|  .##:|  |###|  #:=#.|</text>
-    <text x="16" y="366">.:--:|  .:  |..|  ::  |##:#|  ::  |#=|  ::##::  |#=| ::##: |##:#|  |#=|  :##:|  |###|  .:--:|</text>
+  <!-- Linha vertical fina passando pelo detalhe (o) @@@@@ -->
+  <line x1="922" y1="185" x2="922" y2="306" stroke="#8b877e" stroke-width="1" opacity="0.7"/>
+
+  <!-- Barras verticais estilo código/ASCII no rodapé -->
+  <g font-family="'Courier New', Courier, monospace" font-size="11.5" fill="#7c786e" opacity="0.8">
+    <text x="12" y="318">|#:. ..| |:#| |:.#| |-#|   :..  |:..| |-#| |+##..##=.|  |::##-#| =| |#| |###| |-=:| |..| |:#|</text>
+    <text x="12" y="334">|###:##| |:#| |.=:| |.#|  .:=.  |..:| |.#| |.(#):.=:#|  |#..::#|=| |#| |-#.| |-#.| |..| |:#|</text>
+    <text x="12" y="350">|.:-=##| |:#| |.:=| |#=:|  ++=  |::.| |#=:| |:#:#:##.|  |.::#:..=| |#| |.#.| |:#.| |..| |:#|</text>
+    <text x="12" y="366">|#:.=##| |#:| |#=:| |:-.|  ..:  |..:| |:-.| |###=###.|  |-#:=::##| |#| |###| |:-.| |..| |#:|</text>
   </g>
 
-  <!-- Estrelinhas (sparkles) em preto e vermelho -->
-  <path d="M 760 70 Q 760 88 778 88 Q 760 88 760 106 Q 760 88 742 88 Q 760 88 760 70 Z" fill="#111111"/>
-  <path d="M 1065 44 Q 1065 78 1099 78 Q 1065 78 1065 112 Q 1065 78 1031 78 Q 1065 78 1065 44 Z" fill="#b91c1c"/>
-  <path d="M 678 52 Q 678 62 688 62 Q 678 62 678 72 Q 678 62 668 62 Q 678 62 678 52 Z" fill="#b91c1c"/>
-  <path d="M 885 215 Q 885 235 905 235 Q 885 235 885 255 Q 885 235 865 235 Q 885 235 885 215 Z" fill="#111111"/>
+  <!-- Estrelinhas (sparkles) de vários tamanhos em preto e vermelho -->
+  <path d="M 655 58 Q 655 68 665 68 Q 655 68 655 78 Q 655 68 645 68 Q 655 68 655 58 Z" fill="#111111"/>
+  <path d="M 745 122 Q 745 138 761 138 Q 745 138 745 154 Q 745 138 729 138 Q 745 138 745 122 Z" fill="#b91c1c"/>
+  <path d="M 1062 42 Q 1062 80 1100 80 Q 1062 80 1062 118 Q 1062 80 1024 80 Q 1062 80 1062 42 Z" fill="#111111"/>
+  <path d="M 852 222 Q 852 242 872 242 Q 852 242 852 262 Q 852 242 832 242 Q 852 242 852 222 Z" fill="#b91c1c"/>
+  <path d="M 555 210 Q 555 219 564 219 Q 555 219 555 228 Q 555 219 546 219 Q 555 219 555 210 Z" fill="#111111"/>
+  <path d="M 960 140 Q 960 147 967 147 Q 960 147 960 154 Q 960 147 953 147 Q 960 147 960 140 Z" fill="#b91c1c"/>
 
   <!-- Caminho estilo terminal no topo esquerdo -->
-  <text x="72" y="76" font-family="'Courier New', Courier, monospace" font-size="16" fill="#6b6860" letter-spacing="0.5">~/maiz4 · paraíba, brasil</text>
+  <text x="64" y="68" font-family="'Courier New', Courier, monospace" font-size="16" fill="#6b6860" letter-spacing="0.5">~/maiz4 · paraíba, brasil</text>
 
-  <!-- Nome principal -->
-  <text x="70" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="700" fill="#111111" letter-spacing="-1">maiza</text>
-  <text x="70" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="700" fill="#111111" letter-spacing="-1">moura<tspan fill="#b91c1c">.</tspan></text>
+  <!-- Camada glitch vermelha sutil atrás do nome -->
+  <g filter="url(#glitch-edge)" opacity="0.35">
+    <text x="67" y="160" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" font-style="italic" fill="#dc2626" letter-spacing="-1">maiza</text>
+    <text x="67" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" font-style="italic" fill="#dc2626" letter-spacing="-1">moura.</text>
+  </g>
+
+  <!-- Nome principal em itálico serifado com leve glitch nas bordas -->
+  <g filter="url(#glitch-edge)">
+    <text x="64" y="160" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" font-style="italic" fill="#111111" letter-spacing="-1">maiza</text>
+    <text x="64" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" font-style="italic" fill="#111111" letter-spacing="-1">moura<tspan fill="#b91c1c">.</tspan></text>
+  </g>
 
   <!-- Subtítulo itálico -->
-  <text x="72" y="302" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-style="italic" fill="#2b2b2b">sistemas de informação · java developer.</text>
+  <text x="66" y="294" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-style="italic" fill="#2b2b2b">sistemas de informação · java developer.</text>
 </svg>

@@ -18,7 +18,7 @@
 Estudante de **Sistemas de Informação** pela **Universidade Federal da Paraíba (UFPB)**.  
 Tenho focado em desenvolvimento em Java, construção de APIs REST, modelagem de bancos de dados relacionais e boas práticas de engenharia de software.
 
-- **Formação:** Bacharelado em Sistemas de Informação — UFPB (4º período)
+- **Formação:** Bacharelado em Sistemas de Informação — UFPB
 - **Qualidade:** Testes automatizados (JUnit 5, Mockito, MockMvc, Cypress) e TDD
 - **Explorando atualmente:** Docker, migrations com Flyway e integração full stack
 

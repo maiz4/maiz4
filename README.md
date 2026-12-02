@@ -46,7 +46,6 @@ Tenho focado em desenvolvimento em Java, construção de APIs REST, modelagem de
 | :--- | :--- | :--- |
 | **[prateleira-digital](https://github.com/maiz4/prateleira-digital)** | Mini-ERP full stack de catálogo, estoque, pedidos e anúncios com 220 testes de API e 90 testes E2E | Java, Spring Boot, PostgreSQL, React, Cypress |
 | **[Lynotes (reprodutor-musical)](https://github.com/maiz4/reprodutor-musical)** | Painel administrativo e comunidade musical com integração Deezer/iTunes, player e padrões GoF | Java 21, Javalin, PostgreSQL, Docker, HTMX |
-| **[Mandabaa](https://github.com/maiz4/Mandabaa)** | Plataforma de gestão e incentivo à reciclagem de PET desenvolvida com foco em TDD | Java, Maven, JUnit 5, Mockito |
 | **[financinhas](https://github.com/maiz4/financinhas)** | Sistema web para controle financeiro pessoal com registro de entradas, saídas e saldo | PHP, PostgreSQL, Docker |
 
 ---

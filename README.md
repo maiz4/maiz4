@@ -15,7 +15,7 @@
 
 ### Sobre mim
 
-Estudante do **4º período de Bacharelado em Sistemas de Informação** pela **Universidade Federal da Paraíba (UFPB)**.  
+Estudante de **Sistemas de Informação** pela **Universidade Federal da Paraíba (UFPB)**.  
 Tenho focado em desenvolvimento em Java, construção de APIs REST, modelagem de bancos de dados relacionais e boas práticas de engenharia de software.
 
 - **Formação:** Bacharelado em Sistemas de Informação — UFPB (4º período)
@@ -54,6 +54,6 @@ Tenho focado em desenvolvimento em Java, construção de APIs REST, modelagem de
 ### Estatísticas no GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=maiz4&show_icons=true&theme=transparent&hide_border=true&title_color=be123c&icon_color=be123c&text_color=6b7280" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maiz4&layout=compact&theme=transparent&hide_border=true&title_color=be123c&text_color=6b7280" alt="Top Languages" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=maiz4&show_icons=true&theme=transparent&hide_border=true&title_color=be123c&icon_color=be123c&text_color=6b7280" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=maiz4&layout=compact&theme=transparent&hide_border=true&title_color=be123c&text_color=6b7280" alt="Top Languages" />
 </div>

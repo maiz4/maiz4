@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner-v5.svg" width="100%" alt="Maiza Moura" />
+  <img src="assets/banner-v7.svg" width="100%" alt="Maiza Moura" />
 </div>
 
 <p align="center">
